@@ -1,0 +1,13 @@
+# Downloaded documents directory
+downloads/
+downloaded_documents/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS files
+.DS_Store
+Thumbs.db
